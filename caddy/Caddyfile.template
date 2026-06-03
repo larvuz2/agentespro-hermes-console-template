@@ -1,0 +1,7 @@
+{{DOMAIN}} {
+    basic_auth {
+        {{BASIC_AUTH_USER}} {{BCRYPT_HASH}}
+    }
+
+    reverse_proxy 127.0.0.1:{{PORT}}
+}

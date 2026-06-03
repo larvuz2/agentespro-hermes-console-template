@@ -1,0 +1,13 @@
+# Static fallback only.
+# Do NOT use Netlify as the live Hermes dashboard host.
+# Point the real config subdomain to the VPS with an A record.
+
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
